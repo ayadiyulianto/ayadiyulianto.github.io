@@ -16,6 +16,7 @@
     </nav>
   </div>
 
+  <div class="sidebar-footer">
   <ul class="socials" aria-label="Social media">
     {%- for social in p.socials %}
     <li>
@@ -25,4 +26,8 @@
     </li>
     {%- endfor %}
   </ul>
+  <button type="button" class="theme-toggle" aria-label="Toggle light or dark theme" title="Toggle theme">
+    {% include icon.html name="sun" %}{% include icon.html name="moon" %}
+  </button>
+  </div>
 </header>

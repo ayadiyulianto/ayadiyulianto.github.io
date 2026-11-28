@@ -5,13 +5,49 @@
   var year = document.querySelector("[data-year]");
   if (year) year.textContent = new Date().getFullYear();
 
+  // Light/dark theme toggle
+  var root = document.documentElement;
+  var toggle = document.querySelector(".theme-toggle");
+  var darkQuery = window.matchMedia("(prefers-color-scheme: dark)");
+
+  function currentTheme() {
+    return root.dataset.theme || (darkQuery.matches ? "dark" : "light");
+  }
+
+  function syncToggle() {
+    if (!toggle) return;
+    var next = currentTheme() === "dark" ? "light" : "dark";
+    toggle.setAttribute("aria-label", "Switch to " + next + " theme");
+    toggle.setAttribute("title", "Switch to " + next + " theme");
+    var meta = document.querySelectorAll('meta[name="theme-color"]');
+    var color = getComputedStyle(root).getPropertyValue("--bg").trim();
+    for (var i = 0; i < meta.length; i++) meta[i].setAttribute("content", color);
+  }
+
+  if (toggle) {
+    toggle.addEventListener("click", function () {
+      var next = currentTheme() === "dark" ? "light" : "dark";
+      root.dataset.theme = next;
+      try { localStorage.setItem("theme", next); } catch (e) {}
+      syncToggle();
+    });
+    // Follow OS changes only until the visitor picks a theme themselves
+    var onOsChange = function () {
+      var saved = null;
+      try { saved = localStorage.getItem("theme"); } catch (e) {}
+      if (!saved) { delete root.dataset.theme; syncToggle(); }
+    };
+    if (darkQuery.addEventListener) darkQuery.addEventListener("change", onOsChange);
+    else if (darkQuery.addListener) darkQuery.addListener(onOsChange);
+    syncToggle();
+  }
+
   // Cursor spotlight: only for fine pointers and when motion is OK
   var spotlight = document.querySelector(".spotlight");
   var canHover = window.matchMedia("(hover: hover) and (pointer: fine)").matches;
   var reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
   if (spotlight && canHover && !reduceMotion) {
-    var root = document.documentElement;
     var frame = null;
     var lastX = 0;
     var lastY = 0;
