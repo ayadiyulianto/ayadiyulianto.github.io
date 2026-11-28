@@ -114,25 +114,13 @@ experience:
 
 # Add a `url` to any project to make its card clickable.
 projects:
-  - name: 3D Adventure Game
-    description: An adventure game currently in development.
-    tags: [3D, Adventure, In development]
+  - name: HANA IDFOOD
+    description: Human Resource Information System at ID FOOD.
+    tags: [Web Development, FastAPI, Angular]
     url: ""
   - name: Bas-basan Sepur
     description: A board game brought to life in 3D.
-    tags: [3D, Board game]
-    url: ""
-  - name: Plong
-    description: A 2D arcade game.
-    tags: [2D, Arcade]
-    url: ""
-  - name: Graveyard Battleground
-    description: A 3D shooter.
-    tags: [3D, Shooter]
-    url: ""
-  - name: Ninjaformer
-    description: A 2D platformer.
-    tags: [2D, Platformer]
+    tags: [Game Development, 3D, Board game]
     url: ""
 
 education:
