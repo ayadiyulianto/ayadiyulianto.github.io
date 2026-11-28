@@ -1,0 +1,169 @@
+# ---------------------------------------------------------------
+# All site content lives here. Edit this file to update the page.
+# ---------------------------------------------------------------
+
+name: Adi Yulianto
+headline: Software Developer | IT Enthusiast
+location: Jakarta, Indonesia
+tagline: I build ERP systems, web & mobile apps, backends — and video games.
+
+about:
+  - >-
+    Hey there! I'm Adi, a software developer who's really into all things IT.
+    My work spans <strong>Odoo ERP implementation</strong>, backend services with
+    <strong>Python and FastAPI</strong>, web and native Android apps, and internal
+    systems like HRIS, performance management, and executive dashboards.
+  - >-
+    Outside of client and company work, I run <strong>Rafflesia Bloomworks</strong>,
+    my indie game studio, where I design and build games from 2D platformers
+    to 3D board games.
+  - >-
+    If you'd like to work together or just chat about software development,
+    feel free to reach out anytime. Let's create some amazing stuff together!
+
+socials:
+  - name: GitHub
+    icon: github
+    url: https://github.com/ayadiyulianto
+  - name: LinkedIn
+    icon: linkedin
+    url: https://www.linkedin.com/in/ayadiyulianto
+  - name: Instagram
+    icon: instagram
+    url: https://www.instagram.com/ayadiyulianto_
+  - name: itch.io
+    icon: itchio
+    url: https://ayadiyulianto.itch.io
+  - name: Email
+    icon: mail
+    url: mailto:adiyulianto888@gmail.com
+
+experience:
+  - dates: Sep 2026 — Present
+    title: Information Technology Consultant
+    company: PT Rafflesia Cipta Aplika
+    location: Jakarta, Indonesia
+    url: ""
+    highlights:
+      - "<strong>Odoo ERP implementation & customization:</strong> configuring, customizing, and integrating Odoo modules to centralize accounting, inventory, sales, and HR operations."
+      - "<strong>Web applications:</strong> designing and building custom internal systems (HRIS, KPI tracking, operational workflows, and executive dashboards) tailored to how a company actually works."
+    tags: [Odoo, Python, ERP, Web Apps]
+
+  - dates: Mar 2024 — Aug 2026
+    title: HC Information System Staff
+    company: PT Rajawali Nusantara Indonesia (Persero)
+    location: East Jakarta, Indonesia
+    url: ""
+    summary: "Developed and maintained the company's Human Capital Information System (HCIS), including:"
+    highlights:
+      - Employee database
+      - Performance management system
+      - Learning management system
+      - Assessment center
+      - Employee surveys
+      - Cross-system integration
+    tags:
+      [
+        Python,
+        FastAPI,
+        Angular,
+        React,
+        Node.js,
+        PostgreSQL,
+        MySQL,
+        Moodle,
+        Git,
+        REST API,
+      ]
+
+  - dates: Mar 2023 — Feb 2024
+    title: Management Trainee
+    company: PT Rajawali Nusantara Indonesia (Persero)
+    location: Jatinegara, Jakarta, Indonesia
+    url: ""
+    summary: >-
+      Project Manager within the EBITDA Holding ID FOOD Transformation Team, leading the
+      Procurement Excellence program — gathering and analyzing data to optimize procurement processes.
+    highlights:
+      - Centralized procurement
+      - Vendor management system
+    tags: [Project Management, Procurement, Data Analysis]
+
+  - dates: Jan 2021 — Feb 2023
+    title: Full Stack Developer
+    company: Dinas Komunikasi dan Informatika Kota Bengkulu
+    location: Bengkulu, Indonesia
+    url: ""
+    summary: >-
+      Built native Android apps with Kotlin and web applications with Laravel and Node.js,
+      while providing IT support, troubleshooting issues, and keeping systems running.
+    highlights:
+      - "<strong>Web apps:</strong> Dispora web profile, HD-Manfaat (government assistance recipients), E-kinerja (online attendance & performance reporting), SIRAM (fire incident reporting)."
+      - "<strong>Android apps:</strong> E-kinerja, Merah Putih (government service portal), SIRAM."
+    tags: [Kotlin, Android, Laravel, Node.js]
+
+  - dates: Jan 2020 — Present
+    title: Indie Game Developer
+    company: Rafflesia Bloomworks
+    location: Bengkulu, Indonesia
+    url: ""
+    summary: >-
+      A personal passion project born from my love of gaming. On the way to becoming a game
+      designer, I conceive and build game experiences end to end — see the projects below.
+    tags: [Game Design, Game Development]
+
+# Add a `url` to any project to make its card clickable.
+projects:
+  - name: 3D Adventure Game
+    description: An adventure game currently in development.
+    tags: [3D, Adventure, In development]
+    url: ""
+  - name: Bas-basan Sepur
+    description: A board game brought to life in 3D.
+    tags: [3D, Board game]
+    url: ""
+  - name: Plong
+    description: A 2D arcade game.
+    tags: [2D, Arcade]
+    url: ""
+  - name: Graveyard Battleground
+    description: A 3D shooter.
+    tags: [3D, Shooter]
+    url: ""
+  - name: Ninjaformer
+    description: A 2D platformer.
+    tags: [2D, Platformer]
+    url: ""
+
+education:
+  - dates: 2015 — 2022
+    school: Universitas Bengkulu
+    degree: Bachelor's degree, Informatics
+
+certifications:
+  - name: Unity Certified Associate Programmer
+    level: 2025-2028
+  - name: Google Project Management
+    level: 2023
+
+languages:
+  - name: Indonesian
+    level: Native or bilingual
+  - name: English
+    level: Professional working
+
+skills:
+  - Odoo
+  - Python
+  - FastAPI
+  - Angular
+  - React
+  - Node.js
+  - Laravel
+  - Kotlin
+  - Android
+  - PostgreSQL
+  - MySQL
+  - Moodle
+  - Git
+  - REST API

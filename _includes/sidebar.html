@@ -1,0 +1,28 @@
+{%- assign p = site.data.profile -%}
+<header class="sidebar">
+  <div>
+    <h1 class="name"><a href="{{ '/' | relative_url }}">{{ p.name }}</a></h1>
+    <h2 class="headline">{{ p.headline }}</h2>
+    <p class="tagline">{{ p.tagline }}</p>
+
+    <nav class="nav" aria-label="In-page navigation">
+      <ul>
+        {%- assign ids = "about,experience,projects,education" | split: "," -%}
+        {%- assign labels = "About,Experience,Projects,Education" | split: "," -%}
+        {%- for id in ids %}
+        <li><a href="#{{ id }}" data-nav="{{ id }}"><span class="nav-line"></span><span class="nav-text">{{ labels[forloop.index0] }}</span></a></li>
+        {%- endfor %}
+      </ul>
+    </nav>
+  </div>
+
+  <ul class="socials" aria-label="Social media">
+    {%- for social in p.socials %}
+    <li>
+      <a href="{{ social.url }}"{% unless social.url contains 'mailto:' %} target="_blank" rel="noreferrer noopener"{% endunless %} aria-label="{{ social.name }}{% unless social.url contains 'mailto:' %} (opens in a new tab){% endunless %}" title="{{ social.name }}">
+        {% include icon.html name=social.icon %}
+      </a>
+    </li>
+    {%- endfor %}
+  </ul>
+</header>

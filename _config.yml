@@ -1,1 +1,13 @@
-theme: jekyll-theme-hacker
+title: Adi Yulianto
+description: Software developer in Jakarta building ERP systems, web & mobile apps, backends, and indie games.
+url: https://ayadiyulianto.github.io
+baseurl: ""
+lang: en
+
+exclude:
+  - Profile.pdf
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - .bundle
