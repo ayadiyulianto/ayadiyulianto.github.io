@@ -1,15 +1,15 @@
 ---
 layout: default
 ---
+
 {%- assign p = site.data.profile -%}
 <div class="page">
   {% include sidebar.html %}
 
   <main id="content" class="content" tabindex="-1">
-
     <section id="about" class="section" aria-label="About me">
-      {% include section-heading.html num="01" title="About" %}
-      {%- for para in p.about %}
+      {% include section-heading.html num="01" title="About" %} {%- for para in
+      p.about %}
       <p>{{ para }}</p>
       {%- endfor %}
     </section>
@@ -23,23 +23,38 @@ layout: default
           <div class="card-body">
             <h3 class="card-title">
               {%- if job.url != '' and job.url -%}
-              <a href="{{ job.url }}" target="_blank" rel="noreferrer noopener" class="card-link">
-                <span>{{ job.title }} · <span class="nowrap">{{ job.company }}&nbsp;{% include icon.html name="arrow" %}</span></span>
+              <a
+                href="{{ job.url }}"
+                target="_blank"
+                rel="noreferrer noopener"
+                class="card-link"
+              >
+                <span
+                  >{{ job.title }} ·
+                  <span class="nowrap"
+                    >{{ job.company }}&nbsp;{% include icon.html name="arrow"
+                    %}</span
+                  ></span
+                >
               </a>
               {%- else -%}
-              <span>{{ job.title }} · <span class="company">{{ job.company }}</span></span>
+              <span
+                >{{ job.title }} ·
+                <span class="company">{{ job.company }}</span></span
+              >
               {%- endif -%}
             </h3>
-            {%- if job.location %}<p class="card-sub">{{ job.location }}</p>{% endif %}
-            {%- if job.summary %}<p class="card-text">{{ job.summary }}</p>{% endif %}
-            {%- if job.highlights %}
+            {%- if job.location %}
+            <p class="card-sub">{{ job.location }}</p>
+            {% endif %} {%- if job.summary %}
+            <p class="card-text">{{ job.summary }}</p>
+            {% endif %} {%- if job.highlights %}
             <ul class="card-list">
               {%- for h in job.highlights %}
               <li>{{ h }}</li>
               {%- endfor %}
             </ul>
-            {%- endif %}
-            {% include tags.html tags=job.tags %}
+            {%- endif %} {% include tags.html tags=job.tags %}
           </div>
         </li>
         {%- endfor %}
@@ -48,17 +63,26 @@ layout: default
 
     <section id="projects" class="section" aria-label="Selected projects">
       {% include section-heading.html num="03" title="Projects" %}
-      <p class="section-intro">Games from <strong>Rafflesia Bloomworks</strong>, my indie game studio.</p>
       <ol class="cards">
-        {%- for proj in p.projects %}
-        {%- assign initial = proj.name | slice: 0 -%}
+        {%- for proj in p.projects %} {%- assign initial = proj.name | slice: 0
+        -%}
         <li class="card{% if proj.url != '' and proj.url %} is-link{% endif %}">
-          <div class="card-meta"><div class="thumb" aria-hidden="true">{{ initial }}</div></div>
+          <div class="card-meta">
+            <div class="thumb" aria-hidden="true">{{ initial }}</div>
+          </div>
           <div class="card-body">
             <h3 class="card-title">
               {%- if proj.url != '' and proj.url -%}
-              <a href="{{ proj.url }}" target="_blank" rel="noreferrer noopener" class="card-link">
-                <span class="nowrap">{{ proj.name }}&nbsp;{% include icon.html name="arrow" %}</span>
+              <a
+                href="{{ proj.url }}"
+                target="_blank"
+                rel="noreferrer noopener"
+                class="card-link"
+              >
+                <span class="nowrap"
+                  >{{ proj.name }}&nbsp;{% include icon.html name="arrow"
+                  %}</span
+                >
               </a>
               {%- else -%}
               <span>{{ proj.name }}</span>
@@ -72,7 +96,11 @@ layout: default
       </ol>
     </section>
 
-    <section id="education" class="section" aria-label="Education, certifications, languages and skills">
+    <section
+      id="education"
+      class="section"
+      aria-label="Education, certifications, languages and skills"
+    >
       {% include section-heading.html num="04" title="Education" %}
       <ol class="cards">
         {%- for edu in p.education %}
@@ -90,13 +118,14 @@ layout: default
         <div class="fact">
           <h3>Certifications</h3>
           <ul>
-            {%- for c in p.certifications %}
-            {%- if c.name %}
-            <li>{{ c.name }}{% if c.level %} <span class="muted">· {{ c.level }}</span>{% endif %}</li>
+            {%- for c in p.certifications %} {%- if c.name %}
+            <li>
+              {{ c.name }}{% if c.level %}
+              <span class="muted">· {{ c.level }}</span>{% endif %}
+            </li>
             {%- else %}
             <li>{{ c }}</li>
-            {%- endif %}
-            {%- endfor %}
+            {%- endif %} {%- endfor %}
           </ul>
         </div>
         <div class="fact">
@@ -114,8 +143,34 @@ layout: default
       </div>
     </section>
 
+    {%- if p.resume and p.resume != '' %}
+    <div class="resume-cta">
+      <a class="button" href="{{ p.resume | relative_url }}" download>
+        {% include icon.html name="download" %}<span>Download Résumé</span><span class="button-meta">PDF</span>
+      </a>
+    </div>
+    {%- endif %}
+
     <footer class="footer">
-      <p>Built with <a href="https://jekyllrb.com" target="_blank" rel="noreferrer noopener">Jekyll</a> and hosted on <a href="https://pages.github.com" target="_blank" rel="noreferrer noopener">GitHub Pages</a>. Set in <a href="https://rsms.me/inter/" target="_blank" rel="noreferrer noopener">Inter</a>.</p>
+      <p>
+        Built with
+        <a href="https://jekyllrb.com" target="_blank" rel="noreferrer noopener"
+          >Jekyll</a
+        >
+        and hosted on
+        <a
+          href="https://pages.github.com"
+          target="_blank"
+          rel="noreferrer noopener"
+          >GitHub Pages</a
+        >. Set in
+        <a
+          href="https://rsms.me/inter/"
+          target="_blank"
+          rel="noreferrer noopener"
+          >Inter</a
+        >.
+      </p>
       <p>© <span data-year>{{ site.time | date: "%Y" }}</span> {{ p.name }}</p>
     </footer>
   </main>

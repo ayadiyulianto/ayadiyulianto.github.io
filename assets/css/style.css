@@ -491,6 +491,46 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .fact > ul:not(.tags) > li + li { margin-top: 0.25rem; }
 .fact .tags { margin-top: 0; }
 
+/* Résumé download ---------------------------------------------------- */
+/* Pull up into the previous section's bottom spacing so it reads as part of it */
+.resume-cta { margin: -1.5rem 0 4rem; }
+@media (min-width: 768px) { .resume-cta { margin-top: -3rem; } }
+@media (min-width: 1024px) { .resume-cta { margin: -5rem 0 6rem; } }
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.75rem 1.25rem;
+  border: 1px solid var(--accent);
+  border-radius: var(--radius);
+  color: var(--accent);
+  font-size: 0.92rem;
+  font-weight: 600;
+  line-height: 1;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+.button:hover {
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+.button .icon {
+  width: 18px;
+  height: 18px;
+  transition: transform 0.2s ease;
+}
+.button:hover .icon,
+.button:focus-visible .icon { transform: translateY(2px); }
+.button-meta {
+  margin-left: 0.25rem;
+  padding-left: 0.75rem;
+  border-left: 1px solid rgba(var(--accent-rgb), 0.35);
+  font-size: 0.7rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  opacity: 0.8;
+}
+
 /* Footer ------------------------------------------------------------- */
 .footer {
   max-width: 28rem;

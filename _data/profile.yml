@@ -7,6 +7,9 @@ headline: Software Developer | IT Enthusiast
 location: Jakarta, Indonesia
 tagline: I build ERP systems, web & mobile apps, backends — and video games.
 
+# Résumé PDF for the download button at the bottom of the page (leave empty to hide it)
+resume: /assets/Profile-Adi-Yulianto.pdf
+
 about:
   - >-
     Hey there! I'm Adi, a software developer who's really into all things IT.
@@ -16,7 +19,7 @@ about:
   - >-
     Outside of client and company work, I run <strong>Rafflesia Bloomworks</strong>,
     my indie game studio, where I design and build games from 2D platformers
-    to 3D board games.
+    to 3D adventure games.
   - >-
     If you'd like to work together or just chat about software development,
     feel free to reach out anytime. Let's create some amazing stuff together!
@@ -47,12 +50,12 @@ experience:
     highlights:
       - "<strong>Odoo ERP implementation & customization:</strong> configuring, customizing, and integrating Odoo modules to centralize accounting, inventory, sales, and HR operations."
       - "<strong>Web applications:</strong> designing and building custom internal systems (HRIS, KPI tracking, operational workflows, and executive dashboards) tailored to how a company actually works."
-    tags: [Odoo, Python, ERP, Web Apps]
+    tags: [Odoo, ERP, Web Apps, Python, Angular, Laravel]
 
   - dates: Mar 2024 — Aug 2026
     title: HC Information System Staff
     company: PT Rajawali Nusantara Indonesia (Persero)
-    location: East Jakarta, Indonesia
+    location: Jakarta, Indonesia
     url: ""
     summary: "Developed and maintained the company's Human Capital Information System (HCIS), including:"
     highlights:
@@ -62,24 +65,12 @@ experience:
       - Assessment center
       - Employee surveys
       - Cross-system integration
-    tags:
-      [
-        Python,
-        FastAPI,
-        Angular,
-        React,
-        Node.js,
-        PostgreSQL,
-        MySQL,
-        Moodle,
-        Git,
-        REST API,
-      ]
+    tags: [Python, FastAPI, Angular, PostgreSQL, Moodle, Git, REST API]
 
   - dates: Mar 2023 — Feb 2024
     title: Management Trainee
     company: PT Rajawali Nusantara Indonesia (Persero)
-    location: Jatinegara, Jakarta, Indonesia
+    location: Jakarta, Indonesia
     url: ""
     summary: >-
       Project Manager within the EBITDA Holding ID FOOD Transformation Team, leading the
@@ -100,7 +91,7 @@ experience:
     highlights:
       - "<strong>Web apps:</strong> Dispora web profile, HD-Manfaat (government assistance recipients), E-kinerja (online attendance & performance reporting), SIRAM (fire incident reporting)."
       - "<strong>Android apps:</strong> E-kinerja, Merah Putih (government service portal), SIRAM."
-    tags: [Kotlin, Android, Laravel, Node.js]
+    tags: [Kotlin, Android, Laravel, Node.js, Git]
 
   - dates: Jan 2020 — Present
     title: Indie Game Developer
@@ -109,19 +100,31 @@ experience:
     url: ""
     summary: >-
       A personal passion project born from my love of gaming. On the way to becoming a game
-      designer, I conceive and build game experiences end to end — see the projects below.
-    tags: [Game Design, Game Development]
+      designer, I learn and build game experiences end to end.
+    tags: [Game Design, Game Development, Unity, C#]
 
 # Add a `url` to any project to make its card clickable.
 projects:
-  - name: HANA IDFOOD
+  - name: SCALEAPP
+    description: Odoo ERP implementation, custom modules, and system integration services.
+    tags: [ERP, Odoo]
+    url: "https://scaleapp.co.id"
+  - name: HANA ID FOOD
     description: Human Resource Information System at ID FOOD.
     tags: [Web Development, FastAPI, Angular]
-    url: ""
-  - name: Bas-basan Sepur
-    description: A board game brought to life in 3D.
-    tags: [Game Development, 3D, Board game]
-    url: ""
+    url: "https://hana.idfood.co.id"
+  - name: IRIS - PG Rajawali I
+    description: Human Resource Information System at PT PG Rajawali I.
+    tags: [Web Development, FastAPI, Angular]
+    url: "https://pms.rw1.co.id/"
+  - name: SIPANDA - PG Candi Baru
+    description: Performance Management System at PT PG Candi Baru.
+    tags: [Web Development, Laravel, PostgreSQL]
+    url: "https://pgcandibaru.co.id"
+  - name: BAS-BASAN SEPUR
+    description: A traditional board game brought to life in 3D.
+    tags: [Game Development, 3D, Unity]
+    url: "https://ayadiyulianto.itch.io/bas-basan-sepur"
 
 education:
   - dates: 2015 — 2022
@@ -151,5 +154,7 @@ skills:
   - PostgreSQL
   - MySQL
   - Git
+  - Docker
   - REST API
   - Unity
+  - C#
